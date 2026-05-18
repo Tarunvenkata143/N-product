@@ -1,0 +1,13 @@
+# Run Commands for the Nutrition Store Project
+
+# 1. Navigate to the project folder
+cd "C:\Users\tarun\OneDrive\Desktop\Product--main"
+
+# 2. Start the PHP built-in server in PowerShell
+& "C:\xampp\php\php.exe" -S localhost:8000
+
+# 3. Start the PHP built-in server in Command Prompt (cmd.exe)
+"C:\xampp\php\php.exe" -S localhost:8000
+
+# 4. Open the app in your browser
+http://localhost:8000/
